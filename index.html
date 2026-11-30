@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7d8e3">
+  <title>Little Diary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="public-page">
+  <div class="site-shell">
+    <div class="awning" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-stickers" aria-hidden="true">
+          <svg class="kawaii-ico" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="3.4" fill="#ffd9e8" stroke="#bd7d97" stroke-width="1.5"/><circle cx="18" cy="9.8" r="3.4" fill="#ffeec2" stroke="#bd7d97" stroke-width="1.5"/><circle cx="15.8" cy="16.8" r="3.4" fill="#d9f2d0" stroke="#bd7d97" stroke-width="1.5"/><circle cx="8.2" cy="16.8" r="3.4" fill="#d9efff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="6" cy="9.8" r="3.4" fill="#eadcff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" fill="#fff1a8" stroke="#bd7d97" stroke-width="1.5"/></svg>
+          <svg class="kawaii-ico" width="22" height="22" viewBox="0 0 24 24"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#fbc2d7" stroke="#ad6983" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="#fff2b8" stroke="#ad6983" stroke-width="1.6"/></svg>
+          <svg class="kawaii-ico" width="22" height="22" viewBox="0 0 24 24"><path d="M12 2.5l2.5 5.8 6.2.6-4.7 4.1 1.4 6.1L12 15.9 6.6 19.1 8 13 3.3 8.9l6.2-.6z" fill="#ffeb99" stroke="#be9452" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="eyebrow">a little kawaii corner on the internet</p>
+        <h1>Little Diary</h1>
+        <p class="header-subtitle">um cantinho social pastel para criar seu perfil, colocar sua música favorita e compartilhar histórias</p>
+        <div class="date-ribbon-pill">
+          <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2 6.8L21 11l-7 2.2L12 20l-2-6.8L3 11l7-2.2z" fill="#fff1b3" stroke="#cca258" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>personalize banner, foto em círculo e música no perfil</span>
+          <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2 6.8L21 11l-7 2.2L12 20l-2-6.8L3 11l7-2.2z" fill="#fff1b3" stroke="#cca258" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <div class="header-float float-left-top" aria-hidden="true">
+        <svg class="kawaii-ico" width="28" height="28" viewBox="0 0 24 24"><path d="M11.5 11.5C9 6.5 3.5 5 3.5 9.5c0 2.5 3 3.5 6 3.5-2.5.8-4.5 2.5-3.5 4.8 1 2.2 4.5 1 5.5-2.8" fill="#d9f0ff" stroke="#7ca2bf" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.5 11.5C15 6.5 20.5 5 20.5 9.5c0 2.5-3 3.5-6 3.5 2.5.8 4.5 2.5 3.5 4.8-1 2.2-4.5 1-5.5-2.8" fill="#eadcff" stroke="#9681ba" stroke-width="1.6" stroke-linejoin="round"/><line x1="12" y1="8" x2="12" y2="17" stroke="#8d6e7b" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="header-float float-right-top" aria-hidden="true">
+        <svg class="kawaii-ico" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2.5l2.5 5.8 6.2.6-4.7 4.1 1.4 6.1L12 15.9 6.6 19.1 8 13 3.3 8.9l6.2-.6z" fill="#ffeb99" stroke="#be9452" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="header-float float-right-bottom" aria-hidden="true">
+        <svg class="kawaii-ico" width="24" height="24" viewBox="0 0 24 24"><path d="M9 17V6l10-2v11" fill="none" stroke="#8468ad" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.8" cy="17.5" r="3.2" fill="#e5d6ff" stroke="#8468ad" stroke-width="1.8"/><circle cx="16.8" cy="15.5" r="3.2" fill="#cbe9ff" stroke="#8468ad" stroke-width="1.8"/></svg>
+      </div>
+      <div class="header-float float-left-bottom" aria-hidden="true">
+        <svg class="kawaii-ico" width="24" height="24" viewBox="0 0 24 24"><path d="M12 20.5c-4.5-2-7-6.2-6.5-10.2.4-2.8 3-4.3 6.5-4.3s6.1 1.5 6.5 4.3c.5 4-2 8.2-6.5 10.2z" fill="#ffb8c9" stroke="#b3657b" stroke-width="1.7"/><path d="M8 6.5c1.5-2 6.5-2 8 0-1.6 1.5-6.4 1.5-8 0z" fill="#bfe7b4" stroke="#6d9362" stroke-width="1.5"/></svg>
+      </div>
+    </header>
+
+    <div class="gingham-nav-bar">
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="nav-pill active" href="#inicio">
+          <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.5 5.8 6.2.6-4.7 4.1 1.4 6.1L12 15.9 6.6 19.1 8 13 3.3 8.9l6.2-.6z" fill="#ffeb99" stroke="#be9452" stroke-width="1.7"/></svg>
+          home
+        </a>
+        <a class="nav-pill pill-peach" href="#comunidade">
+          <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4s-7.5-4.7-9.2-9C1.5 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.5 3.5 4.2 6.9-1.7 4.3-9.2 9-9.2 9z" fill="#f7b7cd" stroke="#b36c87" stroke-width="1.8"/></svg>
+          perfis
+        </a>
+        <a class="nav-pill pill-pink" href="#publicar">
+          <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="3.4" fill="#ffd9e8" stroke="#bd7d97" stroke-width="1.5"/><circle cx="18" cy="9.8" r="3.4" fill="#ffeec2" stroke="#bd7d97" stroke-width="1.5"/><circle cx="15.8" cy="16.8" r="3.4" fill="#d9f2d0" stroke="#bd7d97" stroke-width="1.5"/><circle cx="8.2" cy="16.8" r="3.4" fill="#d9efff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="6" cy="9.8" r="3.4" fill="#eadcff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" fill="#fff1a8" stroke="#bd7d97" stroke-width="1.5"/></svg>
+          escrever
+        </a>
+        <button type="button" class="nav-pill pill-lavender" id="btnNavMeuPerfil">
+          <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#fbc2d7" stroke="#ad6983" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" fill="#fff2b8" stroke="#ad6983" stroke-width="1.6"/></svg>
+          meu perfil
+        </button>
+      </nav>
+    </div>
+    <div class="pastel-gingham-strip" aria-hidden="true"></div>
+    <div class="cross-stitch-row" aria-hidden="true">
+      <span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span>
+      <span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span>
+      <span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span>
+      <span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span><span class="cross-dot"></span>
+    </div>
+
+    <main id="inicio" class="blog-layout">
+      <aside class="sidebar left-sidebar">
+        <section class="cute-card profile-card" id="sobre">
+          <div class="mini-user-banner" id="meuPerfilBanner"></div>
+          <div class="kawaii-ring-avatar">
+            <img id="meuPerfilAvatar" src="" alt="Foto circular do seu perfil">
+          </div>
+          <div class="mood-badge" id="meuPerfilMood">Good morning</div>
+          <h2 id="meuPerfilNome">Visitante fofo(a)</h2>
+          <p id="meuPerfilBio">Personalize seu cantinho com foto, banner e música igual às redes sociais!</p>
+          <div class="profile-card-actions">
+            <button type="button" class="soft-button soft-button-sm" id="btnEditarMeuPerfil">editar foto &amp; banner</button>
+            <a class="soft-button soft-button-alt soft-button-sm" id="linkVerMeuPerfil" href="#" hidden>ver meu perfil</a>
+          </div>
+        </section>
+
+        <section class="taped-note" aria-label="Links rápidos">
+          <span class="washi-tape tape-tl" aria-hidden="true"></span>
+          <span class="washi-tape tape-tr" aria-hidden="true"></span>
+          <span class="washi-tape tape-bl" aria-hidden="true"></span>
+          <span class="washi-tape tape-br" aria-hidden="true"></span>
+          <div class="taped-note-links">
+            <a href="#inicio">
+              <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4C11 4 5 9 5 17c5 0 14-2 14-13z" fill="#ccebc0" stroke="#6c945c" stroke-width="1.7"/></svg>
+              Início do diário
+            </a>
+            <a href="#comunidade">
+              <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="3.4" fill="#ffd9e8" stroke="#bd7d97" stroke-width="1.5"/><circle cx="18" cy="9.8" r="3.4" fill="#ffeec2" stroke="#bd7d97" stroke-width="1.5"/><circle cx="15.8" cy="16.8" r="3.4" fill="#d9f2d0" stroke="#bd7d97" stroke-width="1.5"/><circle cx="8.2" cy="16.8" r="3.4" fill="#d9efff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="6" cy="9.8" r="3.4" fill="#eadcff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" fill="#fff1a8" stroke="#bd7d97" stroke-width="1.5"/></svg>
+              Ver perfis
+            </a>
+            <a href="#publicar">
+              <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.5 5.8 6.2.6-4.7 4.1 1.4 6.1L12 15.9 6.6 19.1 8 13 3.3 8.9l6.2-.6z" fill="#ffeb99" stroke="#be9452" stroke-width="1.7"/></svg>
+              Escrever post
+            </a>
+            <a href="#feed">
+              <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5c-4.5-2-7-6.2-6.5-10.2.4-2.8 3-4.3 6.5-4.3s6.1 1.5 6.5 4.3c.5 4-2 8.2-6.5 10.2z" fill="#ffb8c9" stroke="#b3657b" stroke-width="1.7"/><path d="M8 6.5c1.5-2 6.5-2 8 0-1.6 1.5-6.4 1.5-8 0z" fill="#bfe7b4" stroke="#6d9362" stroke-width="1.5"/></svg>
+              Mural da comunidade
+            </a>
+            <button type="button" id="btnSidebarCriarPerfil">
+              <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#fbc2d7" stroke="#ad6983" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" fill="#fff2b8" stroke="#ad6983" stroke-width="1.6"/></svg>
+              Criar / trocar perfil
+            </button>
+            <a href="admin.html">
+              <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3" fill="#fff6dc" stroke="#be9465" stroke-width="1.7"/><path d="M4 7.5l8 5.5 8-5.5" fill="none" stroke="#be9465" stroke-width="1.7"/><circle cx="12" cy="13" r="2" fill="#f7b7cd"/></svg>
+              Área administrativa
+            </a>
+          </div>
+        </section>
+
+        <section class="cute-card card-lavender sidebar-card mini-note">
+          <h2 class="side-heading">
+            <svg class="kawaii-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4s-7.5-4.7-9.2-9C1.5 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.5 3.5 4.2 6.9-1.7 4.3-9.2 9-9.2 9z" fill="#f7b7cd" stroke="#b36c87" stroke-width="1.8"/></svg>
+            little reminder
+          </h2>
+          <p>“Pequenas coisas também merecem ser lembradas.”</p>
+          <span>feito com carinho pastel</span>
+        </section>
+      </aside>
+
+      <section class="main-column">
+        <section class="welcome-panel cute-card">
+          <div class="ribbon-title-wrap">
+            <div class="ribbon-title">Bem-vindo ao Little Diary</div>
+          </div>
+          <p>
+            Este espaço funciona como uma <span class="highlight-pink">pequena rede social kawaii</span>!
+            Cada pessoa pode montar seu próprio perfil com <span class="highlight-sky">banner e foto</span> no canto esquerdo,
+            colocar sua <span class="highlight-mint">música favorita</span> e deixar recadinhos nos posts da comunidade!!!
+          </p>
+          <div class="kawaii-divider" aria-hidden="true">
+            <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24"><path d="M12 20.4s-7.5-4.7-9.2-9C1.5 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.5 3.5 4.2 6.9-1.7 4.3-9.2 9-9.2 9z" fill="#f7b7cd" stroke="#b36c87" stroke-width="1.8"/></svg>
+            <svg class="kawaii-ico" width="18" height="18" viewBox="0 0 24 24"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#ffeb99" stroke="#be9452" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" fill="#fbc2d7" stroke="#ad6983" stroke-width="1.6"/></svg>
+            <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24"><path d="M12 20.4s-7.5-4.7-9.2-9C1.5 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.5 3.5 4.2 6.9-1.7 4.3-9.2 9-9.2 9z" fill="#ccebc0" stroke="#6c945c" stroke-width="1.8"/></svg>
+            <svg class="kawaii-ico" width="18" height="18" viewBox="0 0 24 24"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#d9f0ff" stroke="#7ca2bf" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" fill="#fff2b8" stroke="#be9452" stroke-width="1.6"/></svg>
+            <svg class="kawaii-ico" width="16" height="16" viewBox="0 0 24 24"><path d="M12 20.4s-7.5-4.7-9.2-9C1.5 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.5 3.5 4.2 6.9-1.7 4.3-9.2 9-9.2 9z" fill="#eadcff" stroke="#9681ba" stroke-width="1.8"/></svg>
+          </div>
+          <div class="mini-stickers-row" aria-hidden="true">
+            <div class="sticker-tile tile-pink">
+              <svg width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="3.4" fill="#ffd9e8" stroke="#bd7d97" stroke-width="1.5"/><circle cx="18" cy="9.8" r="3.4" fill="#ffeec2" stroke="#bd7d97" stroke-width="1.5"/><circle cx="15.8" cy="16.8" r="3.4" fill="#d9f2d0" stroke="#bd7d97" stroke-width="1.5"/><circle cx="8.2" cy="16.8" r="3.4" fill="#d9efff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="6" cy="9.8" r="3.4" fill="#eadcff" stroke="#bd7d97" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" fill="#fff1a8" stroke="#bd7d97" stroke-width="1.5"/></svg>
+            </div>
+            <div class="sticker-tile tile-yellow">
+              <svg width="28" height="28" viewBox="0 0 24 24"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#fbc2d7" stroke="#ad6983" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" fill="#fff2b8" stroke="#ad6983" stroke-width="1.6"/></svg>
+            </div>
+            <div class="sticker-tile tile-blue">
+              <svg width="28" height="28" viewBox="0 0 24 24"><path d="M11.5 11.5C9 6.5 3.5 5 3.5 9.5c0 2.5 3 3.5 6 3.5-2.5.8-4.5 2.5-3.5 4.8 1 2.2 4.5 1 5.5-2.8" fill="#ffffff" stroke="#7ca2bf" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.5 11.5C15 6.5 20.5 5 20.5 9.5c0 2.5-3 3.5-6 3.5 2.5.8 4.5 2.5 3.5 4.8-1 2.2-4.5 1-5.5-2.8" fill="#eadcff" stroke="#9681ba" stroke-width="1.6" stroke-linejoin="round"/><line x1="12" y1="8" x2="12" y2="17" stroke="#8d6e7b" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="sticker-tile tile-mint">
+              <svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 20.5c-4.5-2-7-6.2-6.5-10.2.4-2.8 3-4.3 6.5-4.3s6.1 1.5 6.5 4.3c.5 4-2 8.2-6.5 10.2z" fill="#ffb8c9" stroke="#b3657b" stroke-width="1.7"/><path d="M8 6.5c1.5-2 6.5-2 8 0-1.6 1.5-6.4 1.5-8 0z" fill="#bfe7b4" stroke="#6d9362" stroke-width="1.5"/></svg>
+            </div>
+            <div class="sticker-tile tile-lavender">
+              <svg width="28" height="28" viewBox="0 0 24 24"><path d="M9 17V6l10-2v11" fill="none" stroke="#8468ad" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.8" cy="17.5" r="3.2" fill="#ffe3ee" stroke="#8468ad" stroke-width="1.8"/><circle cx="16.8" cy="15.5" r="3.2" fill="#cbe9ff" stroke="#8468ad" stroke-width="1.8"/></svg>
+            </div>
+          </div>
+        </section>
+
+        <section class="community-section cute-card" id="comunidade">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">click a profile to visit</p>
+              <h2>Perfis da Comunidade</h2>
+            </div>
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="post-count" id="contadorPerfis">0 perfis</span>
+              <button type="button" class="soft-button soft-button-mint soft-button-sm" id="btnCriarPerfilComunidade">+ meu perfil</button>
+            </div>
+          </div>
+          <div id="listaPerfisComunidade" class="profiles-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="composer cute-card" id="publicar">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">share a little piece of you</p>
+              <h2>Escreva uma publicação</h2>
+            </div>
+            <button type="button" class="soft-button soft-button-alt soft-button-sm" id="btnAbrirPerfilComposer">foto, banner &amp; música</button>
+          </div>
+          <form id="formPublicacao" class="cute-form">
+            <div class="mb-3">
+              <label for="nomeVisitante" class="form-label">Seu nome ou apelido</label>
+              <input class="form-control" id="nomeVisitante" type="text" maxlength="50" placeholder="Como podemos te chamar?" required>
+            </div>
+            <div class="mb-3">
+              <label for="tituloPublicacao" class="form-label">Título</label>
+              <input class="form-control" id="tituloPublicacao" type="text" maxlength="100" placeholder="Dê um título à sua publicação..." required>
+            </div>
+            <div class="mb-3">
+              <label for="conteudoPublicacao" class="form-label">Sua publicação</label>
+              <textarea class="form-control" id="conteudoPublicacao" rows="4" maxlength="3000" placeholder="O que você gostaria de compartilhar hoje?" required></textarea>
+            </div>
+            <div class="composer-footer">
+              <small>Clique no nome de qualquer autor para visitar o perfil completo</small>
+              <button class="soft-button" type="submit">publicar</button>
+            </div>
+            <p class="form-feedback" id="feedbackPublicacao" role="status"></p>
+          </form>
+        </section>
+
+        <section class="feed-section" id="feed">
+          <div class="feed-title-row">
+            <div>
+              <p class="eyebrow">the little diary wall</p>
+              <h2>Últimas publicações</h2>
+            </div>
+            <span class="post-count" id="contadorPosts">0 posts</span>
+          </div>
+          <div id="listaPublicaPosts" class="public-post-list" aria-live="polite"></div>
+        </section>
+      </section>
+
+      <aside class="sidebar right-sidebar">
+        <section class="cute-card card-sky sidebar-card update-card">
+          <h2 class="side-heading">cantinho do blog</h2>
+          <div class="mini-sticker" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24"><path d="M11.5 11.5C9 6.5 3.5 5 3.5 9.5c0 2.5 3 3.5 6 3.5-2.5.8-4.5 2.5-3.5 4.8 1 2.2 4.5 1 5.5-2.8" fill="#d9f0ff" stroke="#7ca2bf" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.5 11.5C15 6.5 20.5 5 20.5 9.5c0 2.5-3 3.5-6 3.5 2.5.8 4.5 2.5 3.5 4.8-1 2.2-4.5 1-5.5-2.8" fill="#eadcff" stroke="#9681ba" stroke-width="1.6" stroke-linejoin="round"/><line x1="12" y1="8" x2="12" y2="17" stroke="#8d6e7b" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <p>Clique nos perfis para ver banner, foto redondinha, bio, música tocando e todas as postagens!</p>
+          <div class="tiny-divider" aria-hidden="true">
+            <svg class="kawaii-ico" width="18" height="18" viewBox="0 0 24 24"><path d="M11 12L4 7.5C2.5 9.5 2.5 14.5 4 16.5L11 12zM13 12l7-4.5c1.5 2 1.5 7 0 9L13 12z" fill="#fbc2d7" stroke="#ad6983" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" fill="#fff2b8" stroke="#ad6983" stroke-width="1.6"/></svg>
+          </div>
+          <p class="small-muted">Volte sempre para ver as novidades!</p>
+        </section>
+        <section class="cute-card card-mint sidebar-card rules-card">
+          <h2 class="side-heading">combinados</h2>
+          <ul>
+            <li>Seja gentil com os outros.</li>
+            <li>Respeite opiniões diferentes.</li>
+            <li>Não compartilhe dados pessoais.</li>
+          </ul>
+        </section>
+        <section class="cute-card card-butter sidebar-card text-center">
+          <h2 class="side-heading">made with love</h2>
+          <div class="sticker-line" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 20.4s-7.5-4.7-9.2-9C1.5 8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.5 3.5 4.2 6.9-1.7 4.3-9.2 9-9.2 9z" fill="#f7b7cd" stroke="#b36c87" stroke-width="1.8"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2.5l2.5 5.8 6.2.6-4.7 4.1 1.4 6.1L12 15.9 6.6 19.1 8 13 3.3 8.9l6.2-.6z" fill="#ffeb99" stroke="#be9452" stroke-width="1.7"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M9 17V6l10-2v11" fill="none" stroke="#8468ad" stroke-width="2.1"/><circle cx="6.8" cy="17.5" r="3.2" fill="#e5d6ff" stroke="#8468ad" stroke-width="1.8"/><circle cx="16.8" cy="15.5" r="3.2" fill="#cbe9ff" stroke="#8468ad" stroke-width="1.8"/></svg>
+          </div>
+          <p class="small-muted">Um blog social pastel, feito com carinho.</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-pattern" aria-hidden="true"></div>
+      <p>Little Diary · um cantinho na internet</p>
+      <a href="admin.html">área administrativa</a>
+    </footer>
+  </div>
+
+  <!--teste 123-->
+  <!-- modal do botstrap -->
+  <div class="modal fade" id="modalPerfil" tabindex="-1" aria-labelledby="modalPerfilTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content kawaii-modal-card">
+        <button type="button" class="kawaii-modal-close" data-bs-dismiss="modal" aria-label="Fechar">x</button>
+        <div class="ribbon-title-wrap">
+          <div class="ribbon-title" id="modalPerfilTitulo">Seu perfil social</div>
+        </div>
+        <p class="modal-subtitle">Escolha sua foto em círculo, banner, frase e música favorita!</p>
+
+        <div class="modal-social-preview">
+          <div class="modal-banner-preview" id="modalBannerPreview">
+            <span>prévia do banner</span>
+          </div>
+          <div class="modal-avatar-preview-wrap">
+            <div class="kawaii-ring-avatar kawaii-ring-sm">
+              <img id="modalAvatarPreview" alt="Prévia da foto de perfil">
+            </div>
+            <div class="modal-preview-meta">
+              <strong id="modalNomePreview">Seu nome</strong>
+              <span id="modalMoodPreview">Good morning</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="formPerfilModal" class="cute-form">
+          <input type="hidden" id="modalPerfilId">
+          <div class="row g-2 mb-2">
+            <div class="col-sm-7">
+              <label for="modalNome" class="form-label">Nome ou apelido</label>
+              <input class="form-control" id="modalNome" type="text" maxlength="50" placeholder="Ex: Alexia" required>
+            </div>
+            <div class="col-sm-5">
+              <label for="modalMood" class="form-label">Frase / mood</label>
+              <input class="form-control" id="modalMood" type="text" maxlength="40" placeholder="Good morning">
+            </div>
+          </div>
+
+          <div class="mb-2">
+            <label for="modalBio" class="form-label">Biografia</label>
+            <textarea class="form-control" id="modalBio" rows="2" maxlength="300" placeholder="Conte sobre você, seus gostos, hobbies..."></textarea>
+          </div>
+
+          <div class="row g-2 mb-2">
+            <div class="col-sm-5">
+              <label for="modalMusicaTitulo" class="form-label">Nome da música</label>
+              <input class="form-control" id="modalMusicaTitulo" type="text" maxlength="80" placeholder="Ex: Lo-fi Strawberry">
+            </div>
+            <div class="col-sm-7">
+              <label for="modalMusicaUrl" class="form-label">Link da música (YouTube, SoundCloud ou MP3)</label>
+              <input class="form-control" id="modalMusicaUrl" type="url" maxlength="500" placeholder="https://open.spotify.com/track/...">
+            </div>
+          </div>
+
+          <div class="row g-2 mb-2">
+            <div class="col-sm-6">
+              <label for="modalAvatar" class="form-label">Foto em círculo (PNG ou JPG)</label>
+              <input class="form-control" id="modalAvatar" type="file" accept="image/png,image/jpeg,image/gif,image/webp">
+              <small class="small-muted">Máximo 500 KB.</small>
+            </div>
+            <div class="col-sm-6">
+              <label for="modalBanner" class="form-label">Banner do topo (PNG ou JPG)</label>
+              <input class="form-control" id="modalBanner" type="file" accept="image/png,image/jpeg,image/gif,image/webp">
+              <small class="small-muted">Máximo 1000 KB.</small>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3 mb-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="modalRemoverAvatar">
+              <label class="form-check-label" for="modalRemoverAvatar">Remover foto atual</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="modalRemoverBanner">
+              <label class="form-check-label" for="modalRemoverBanner">Remover banner atual</label>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <button type="button" class="soft-button soft-button-alt soft-button-sm" id="btnNovoPerfilLimpo">criar novo perfil</button>
+            <button type="submit" class="soft-button">salvar perfil</button>
+          </div>
+          <p class="form-feedback" id="perfilModalFeedback"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="perfis.js"></script>
+  <script src="blog.js"></script>
+</body>
+</html>
